@@ -1,10 +1,10 @@
-# DeepFake Detective 🔍
+# DeepFake Detective 
 
 ### Explainable Deep Learning for Image Forensics
 
 DeepFake Detective is an AI-powered image analysis project designed to investigate potentially manipulated facial images using deep learning, transfer learning and explainable AI techniques.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Develop a deep learning-based image classification system.
 - Investigate facial image manipulation detection.
@@ -12,7 +12,7 @@ DeepFake Detective is an AI-powered image analysis project designed to investiga
 - Apply Grad-CAM for model explainability.
 - Evaluate model performance and robustness.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - Python
 - PyTorch
@@ -22,7 +22,7 @@ DeepFake Detective is an AI-powered image analysis project designed to investiga
 - Scikit-learn
 - Streamlit
 
-## 🚀 Planned Features
+##  Planned Features
 
 - Image upload and preprocessing
 - Real vs potentially manipulated image classification
@@ -31,7 +31,7 @@ DeepFake Detective is an AI-powered image analysis project designed to investiga
 - Model performance comparison
 - Interactive web application
 
-## 📊 Evaluation Metrics
+##  Evaluation Metrics
 
 - Accuracy
 - Precision
@@ -39,14 +39,14 @@ DeepFake Detective is an AI-powered image analysis project designed to investiga
 - F1-score
 - ROC-AUC
 
-## 📌 Project Status
+##  Project Status
 
-🚧 Under Development
+ Under Development
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 Predictions are experimental and should not be considered definitive proof of image authenticity.
 
-## 👨‍💻 Author
+##  Author
 
 Koyya Hrudayesh Venkata Sai Reddy
