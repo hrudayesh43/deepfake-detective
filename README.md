@@ -150,7 +150,16 @@ deepfake-detective/
 ```
 
 The raw and processed datasets, split CSVs, virtual environment, and model checkpoint files are excluded from version control.
+## Application Preview
 
+### Image Upload Workspace
+![Upload Interface](docs/images/app-upload-workspace.png)
+
+### Prediction Results
+![Prediction Results](docs/images/prediction-results.png)
+
+### Grad-CAM Explainability
+![Grad-CAM](docs/images/gradcam-explanation.png)
 ## Current Limitations and Future Work
 
 - The first model was trained on one manipulation category from FaceForensics++.
