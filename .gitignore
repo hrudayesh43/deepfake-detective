@@ -1,23 +1,24 @@
+# Python environments and cache
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# Secrets and editor settings
 .env
+.env.*
+!.env.example
 .vscode/
 
-# Large datasets
-dataset/raw/
-dataset/processed/
-dataset/splits/
-
-# Model checkpoints
-models/*.pth
-models/*.pt
+# Datasets and model checkpoints
+/dataset/
+/models/
+*.pth
+*.pt
 *.h5
 *.onnx
 
-# Temporary files
-*.log
+# System files
 .DS_Store
 Thumbs.db
