@@ -1,0 +1,2 @@
+experiment,accuracy,precision,recall,f1_score,roc_auc,checkpoint_epoch
+Experiment 4 - Compression Augmentation,0.6581632653061225,0.6741573033707865,0.6122448979591837,0.6417112299465241,0.7477092877967513,5

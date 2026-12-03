@@ -1,0 +1,23 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.vscode/
+
+# Large datasets
+dataset/raw/
+dataset/processed/
+dataset/splits/
+
+# Model checkpoints
+models/*.pth
+models/*.pt
+*.h5
+*.onnx
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

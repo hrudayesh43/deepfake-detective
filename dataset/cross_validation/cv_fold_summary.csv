@@ -1,0 +1,6 @@
+fold,train_images,validation_images,train_groups,validation_groups,train_real,train_fake,validation_real,validation_fake,group_overlap
+1,932,213,14,3,466,466,107,106,0
+2,897,248,13,4,449,448,124,124,0
+3,933,212,14,3,467,466,106,106,0
+4,889,256,13,4,445,444,128,128,0
+5,929,216,14,3,465,464,108,108,0
